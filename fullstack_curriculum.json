@@ -1,0 +1,622 @@
+{
+  "title": "30-Day Full-Stack Developer Bootcamp",
+  "overview": "Comprehensive plan to become a full-stack developer in 30 days",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Frontend Fundamentals",
+      "theme": "HTML, CSS, JavaScript Basics",
+      "days": [
+        {
+          "day": 1,
+          "title": "Web Development Introduction & HTML Basics",
+          "topics": [
+            "Web development overview",
+            "HTML structure",
+            "HTML tags",
+            "HTML forms",
+            "Git & GitHub setup"
+          ],
+          "project": "Personal profile webpage",
+          "technologies": [
+            "HTML5",
+            "Git",
+            "GitHub"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 2,
+          "title": "CSS Fundamentals & Styling",
+          "topics": [
+            "CSS selectors",
+            "Box model",
+            "CSS properties",
+            "Layout basics",
+            "Typography"
+          ],
+          "project": "Style the profile page",
+          "technologies": [
+            "CSS3",
+            "CSS Grid",
+            "Flexbox"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 3,
+          "title": "Responsive Design & CSS Grid",
+          "topics": [
+            "Media queries",
+            "Responsive design principles",
+            "CSS Grid",
+            "Flexbox advanced",
+            "Mobile-first approach"
+          ],
+          "project": "Make profile page responsive",
+          "technologies": [
+            "CSS Grid",
+            "Flexbox",
+            "Media Queries"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 4,
+          "title": "JavaScript Fundamentals",
+          "topics": [
+            "Variables & data types",
+            "Functions",
+            "Control structures",
+            "Arrays & objects",
+            "DOM basics"
+          ],
+          "project": "Interactive quiz app",
+          "technologies": [
+            "JavaScript ES6+",
+            "DOM API"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 5,
+          "title": "DOM Manipulation & Events",
+          "topics": [
+            "Event listeners",
+            "DOM traversal",
+            "Element creation",
+            "Event delegation",
+            "Form handling"
+          ],
+          "project": "Dynamic to-do list",
+          "technologies": [
+            "JavaScript",
+            "DOM Events",
+            "Local Storage"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 6,
+          "title": "ES6+ Features & Async JavaScript",
+          "topics": [
+            "Arrow functions",
+            "Template literals",
+            "Promises",
+            "Async/await",
+            "Fetch API"
+          ],
+          "project": "Weather app with API",
+          "technologies": [
+            "ES6+",
+            "Fetch API",
+            "Promises"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 7,
+          "title": "Week 1 Review & Advanced CSS",
+          "topics": [
+            "CSS animations",
+            "Transitions",
+            "SASS/LESS",
+            "CSS Grid advanced",
+            "Project review"
+          ],
+          "project": "Animated portfolio site",
+          "technologies": [
+            "CSS Animations",
+            "SASS",
+            "CSS Grid"
+          ],
+          "duration": "8 hours"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Frontend Frameworks & Backend Introduction",
+      "theme": "React.js, Node.js, Express",
+      "days": [
+        {
+          "day": 8,
+          "title": "React.js Introduction",
+          "topics": [
+            "React basics",
+            "Components",
+            "JSX",
+            "Props",
+            "State management"
+          ],
+          "project": "React counter app",
+          "technologies": [
+            "React",
+            "JSX",
+            "Create React App"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 9,
+          "title": "React Hooks & State Management",
+          "topics": [
+            "useState",
+            "useEffect",
+            "Custom hooks",
+            "Context API",
+            "Component lifecycle"
+          ],
+          "project": "React todo app",
+          "technologies": [
+            "React Hooks",
+            "Context API"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 10,
+          "title": "React Router & Advanced Components",
+          "topics": [
+            "React Router",
+            "Navigation",
+            "Dynamic routing",
+            "Higher-order components",
+            "Render props"
+          ],
+          "project": "Multi-page React app",
+          "technologies": [
+            "React Router",
+            "React Components"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 11,
+          "title": "Node.js & Server Setup",
+          "topics": [
+            "Node.js basics",
+            "NPM",
+            "Modules",
+            "File system",
+            "HTTP server"
+          ],
+          "project": "Basic HTTP server",
+          "technologies": [
+            "Node.js",
+            "NPM",
+            "HTTP Module"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 12,
+          "title": "Express.js & REST APIs",
+          "topics": [
+            "Express setup",
+            "Routing",
+            "Middleware",
+            "REST principles",
+            "JSON handling"
+          ],
+          "project": "REST API server",
+          "technologies": [
+            "Express.js",
+            "REST API",
+            "Middleware"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 13,
+          "title": "Database Integration - MongoDB",
+          "topics": [
+            "MongoDB basics",
+            "Mongoose",
+            "CRUD operations",
+            "Database design",
+            "Collections"
+          ],
+          "project": "API with database",
+          "technologies": [
+            "MongoDB",
+            "Mongoose",
+            "Database Design"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 14,
+          "title": "Week 2 Review & Authentication",
+          "topics": [
+            "JWT tokens",
+            "User authentication",
+            "Password hashing",
+            "Session management",
+            "Security basics"
+          ],
+          "project": "User registration system",
+          "technologies": [
+            "JWT",
+            "bcrypt",
+            "Authentication"
+          ],
+          "duration": "8 hours"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Full-Stack Integration & Advanced Topics",
+      "theme": "MERN Stack, Testing, Deployment",
+      "days": [
+        {
+          "day": 15,
+          "title": "Frontend-Backend Integration",
+          "topics": [
+            "API consumption",
+            "CORS",
+            "Error handling",
+            "Loading states",
+            "Data flow"
+          ],
+          "project": "Full-stack blog app",
+          "technologies": [
+            "React",
+            "Express",
+            "Axios",
+            "CORS"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 16,
+          "title": "Advanced Backend Features",
+          "topics": [
+            "File uploads",
+            "Email integration",
+            "Caching",
+            "Rate limiting",
+            "API documentation"
+          ],
+          "project": "Enhanced blog with uploads",
+          "technologies": [
+            "Multer",
+            "Nodemailer",
+            "Redis",
+            "Swagger"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 17,
+          "title": "Testing & Quality Assurance",
+          "topics": [
+            "Unit testing",
+            "Integration testing",
+            "Jest",
+            "React Testing Library",
+            "Test-driven development"
+          ],
+          "project": "Test suite for blog app",
+          "technologies": [
+            "Jest",
+            "React Testing Library",
+            "Supertest"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 18,
+          "title": "DevOps & Deployment Basics",
+          "topics": [
+            "Docker basics",
+            "Environment variables",
+            "Production builds",
+            "CI/CD introduction",
+            "Cloud platforms"
+          ],
+          "project": "Dockerized application",
+          "technologies": [
+            "Docker",
+            "Docker Compose",
+            "Environment Config"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 19,
+          "title": "Performance Optimization",
+          "topics": [
+            "Code splitting",
+            "Lazy loading",
+            "Database optimization",
+            "Caching strategies",
+            "Bundle analysis"
+          ],
+          "project": "Optimized blog app",
+          "technologies": [
+            "React.lazy",
+            "Webpack",
+            "Performance Tools"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 20,
+          "title": "Security & Best Practices",
+          "topics": [
+            "Input validation",
+            "SQL injection prevention",
+            "XSS protection",
+            "HTTPS",
+            "Security headers"
+          ],
+          "project": "Secured application",
+          "technologies": [
+            "Helmet.js",
+            "Joi",
+            "Security Libraries"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 21,
+          "title": "Week 3 Review & Real-world App",
+          "topics": [
+            "Code review",
+            "Refactoring",
+            "Architecture patterns",
+            "Scalability",
+            "Maintenance"
+          ],
+          "project": "Production-ready blog",
+          "technologies": [
+            "Architecture Patterns",
+            "Code Quality Tools"
+          ],
+          "duration": "8 hours"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Advanced Technologies & Career Skills",
+      "theme": "Modern Stack, Portfolio, Career Prep",
+      "days": [
+        {
+          "day": 22,
+          "title": "Modern Frontend Technologies",
+          "topics": [
+            "Next.js",
+            "TypeScript",
+            "GraphQL",
+            "State management (Redux)",
+            "Modern build tools"
+          ],
+          "project": "Next.js portfolio site",
+          "technologies": [
+            "Next.js",
+            "TypeScript",
+            "GraphQL",
+            "Redux"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 23,
+          "title": "Cloud Services & Deployment",
+          "topics": [
+            "AWS/Azure basics",
+            "Database hosting",
+            "CDN",
+            "Monitoring",
+            "Logging"
+          ],
+          "project": "Cloud-deployed application",
+          "technologies": [
+            "AWS/Azure",
+            "MongoDB Atlas",
+            "Vercel/Netlify"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 24,
+          "title": "Advanced Database & APIs",
+          "topics": [
+            "SQL databases",
+            "PostgreSQL",
+            "Database relationships",
+            "GraphQL APIs",
+            "API versioning"
+          ],
+          "project": "Complex data application",
+          "technologies": [
+            "PostgreSQL",
+            "Prisma",
+            "GraphQL"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 25,
+          "title": "Mobile & Progressive Web Apps",
+          "topics": [
+            "PWA basics",
+            "Service workers",
+            "Mobile responsiveness",
+            "React Native intro",
+            "Cross-platform development"
+          ],
+          "project": "Progressive web app",
+          "technologies": [
+            "PWA",
+            "Service Workers",
+            "Responsive Design"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 26,
+          "title": "Portfolio Development",
+          "topics": [
+            "Portfolio design",
+            "Project showcase",
+            "GitHub profile",
+            "Personal branding",
+            "Code documentation"
+          ],
+          "project": "Professional portfolio",
+          "technologies": [
+            "Portfolio Tools",
+            "GitHub",
+            "Documentation"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 27,
+          "title": "Career Skills & Interview Prep",
+          "topics": [
+            "Technical interviews",
+            "Coding challenges",
+            "System design basics",
+            "Resume writing",
+            "Networking"
+          ],
+          "project": "Interview preparation",
+          "technologies": [
+            "Interview Skills",
+            "Algorithm Practice"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 28,
+          "title": "Capstone Project Day 1",
+          "topics": [
+            "Project planning",
+            "Architecture design",
+            "Technology selection",
+            "MVP definition",
+            "Development start"
+          ],
+          "project": "Full-stack capstone project",
+          "technologies": [
+            "Full MERN Stack",
+            "Project Management"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 29,
+          "title": "Capstone Project Day 2",
+          "topics": [
+            "Feature implementation",
+            "Testing",
+            "Bug fixes",
+            "Performance optimization",
+            "Documentation"
+          ],
+          "project": "Capstone project completion",
+          "technologies": [
+            "Full Stack Implementation"
+          ],
+          "duration": "8 hours"
+        },
+        {
+          "day": 30,
+          "title": "Project Presentation & Next Steps",
+          "topics": [
+            "Project presentation",
+            "Code review",
+            "Deployment",
+            "Career planning",
+            "Continuous learning"
+          ],
+          "project": "Final presentation",
+          "technologies": [
+            "Presentation Skills",
+            "Career Planning"
+          ],
+          "duration": "8 hours"
+        }
+      ]
+    }
+  ],
+  "technologies": {
+    "frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript ES6+",
+      "React.js",
+      "Next.js",
+      "TypeScript"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "Python",
+      "Django/Flask"
+    ],
+    "databases": [
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "tools": [
+      "Git",
+      "Docker",
+      "Jest",
+      "Webpack",
+      "Babel"
+    ],
+    "cloud": [
+      "AWS",
+      "Azure",
+      "Vercel",
+      "Netlify",
+      "Heroku"
+    ]
+  },
+  "learning_resources": {
+    "documentation": [
+      "MDN Web Docs",
+      "React Documentation",
+      "Node.js Docs"
+    ],
+    "practice": [
+      "freeCodeCamp",
+      "LeetCode",
+      "HackerRank",
+      "Codewars"
+    ],
+    "communities": [
+      "Stack Overflow",
+      "Reddit r/webdev",
+      "Discord servers",
+      "GitHub"
+    ]
+  }
+}

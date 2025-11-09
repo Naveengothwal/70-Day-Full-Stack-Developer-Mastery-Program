@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>70-Day Full-Stack Developer Mastery Program</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-header">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>70-Day Mastery</span>
+                </div>
+                <div class="nav-stats">
+                    <span class="days-counter">Day <span id="currentDay">1</span> of 70</span>
+                    <span class="progress-percentage"><span id="overallProgress">0</span>% Complete</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-main">70-Day Full-Stack Developer</span>
+                    <span class="title-sub">Mastery Program</span>
+                </h1>
+                <p class="hero-description">
+                    Complete transformation from beginner to full-stack developer
+                    <br>HTML • CSS • JavaScript • React • Node.js • SQL • C# • Spring Boot • DSA
+                </p>
+                
+                <!-- Progress Ring -->
+                <div class="progress-ring-container">
+                    <div class="progress-ring">
+                        <svg class="progress-ring-svg" width="200" height="200">
+                            <circle class="progress-ring-background" cx="100" cy="100" r="85"></circle>
+                            <circle class="progress-ring-progress" cx="100" cy="100" r="85" id="progressCircle"></circle>
+                        </svg>
+                        <div class="progress-ring-content">
+                            <div class="progress-percentage-large">
+                                <span id="progressPercentage">0</span>%
+                            </div>
+                            <div class="progress-days">
+                                <span id="completedDays">0</span> / 70 Days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn--primary btn--lg start-journey-btn">
+                    <i class="fas fa-rocket"></i>
+                    Start Your Journey
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phase Cards -->
+    <section class="phases-section">
+        <div class="container">
+            <h2 class="section-title">Your Learning Journey</h2>
+            <div class="phases-grid" id="phasesGrid">
+                <!-- Phase cards will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section" id="timelineSection">
+        <div class="container">
+            <h2 class="section-title">70-Day Timeline</h2>
+            <div class="timeline-container">
+                <div class="timeline-scroll" id="timelineScroll">
+                    <div class="timeline-track" id="timelineTrack">
+                        <!-- Timeline days will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="tech-stack-section">
+        <div class="container">
+            <h2 class="section-title">Technology Stack</h2>
+            <div class="tech-grid" id="techGrid">
+                <!-- Tech icons will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Day Detail Modal -->
+    <div class="modal hidden" id="dayModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modalTitle">Day Details</h3>
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="day-info">
+                    <div class="day-number" id="modalDayNumber">Day 1</div>
+                    <div class="day-phase" id="modalPhase">Phase 1: Frontend Foundation</div>
+                </div>
+                
+                <div class="day-content">
+                    <div class="content-section">
+                        <h4>Topics Covered</h4>
+                        <ul class="topics-list" id="modalTopics"></ul>
+                    </div>
+                    
+                    <div class="content-section">
+                        <h4>Today's Project</h4>
+                        <div class="project-info" id="modalProject"></div>
+                    </div>
+                    
+                    <div class="content-section">
+                        <h4>Technologies</h4>
+                        <div class="tech-tags" id="modalTechnologies"></div>
+                    </div>
+                    
+                    <div class="content-section">
+                        <h4>Practice</h4>
+                        <div class="practice-info" id="modalPractice"></div>
+                    </div>
+                </div>
+                
+                <div class="day-actions">
+                    <button class="btn btn--secondary" id="markAsCompleteBtn">
+                        <i class="fas fa-check"></i>
+                        Mark as Complete
+                    </button>
+                    <button class="btn btn--outline" id="prevDayBtn">
+                        <i class="fas fa-chevron-left"></i>
+                        Previous Day
+                    </button>
+                    <button class="btn btn--outline" id="nextDayBtn">
+                        Next Day
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Statistics Panel -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="statsCompletedDays">0</div>
+                        <div class="stat-label">Days Completed</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="statsHoursStudied">0</div>
+                        <div class="stat-label">Hours Studied</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="statsSkillsLearned">0</div>
+                        <div class="stat-label">Skills Learned</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="statsProjectsBuilt">0</div>
+                        <div class="stat-label">Projects Built</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 70-Day Full-Stack Developer Mastery Program</p>
+                <p>Transform your career in 70 days!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

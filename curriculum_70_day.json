@@ -1,0 +1,1511 @@
+{
+  "title": "70-Day Full-Stack Developer Mastery Program",
+  "subtitle": "HTML, CSS, JS, ReactJS, Node.js, SQL, C#, Spring Boot, DSA & DBMS",
+  "overview": "Complete transformation from beginner to full-stack developer in 70 days",
+  "total_days": 70,
+  "weeks": 10,
+  "daily_hours": "6-8 hours",
+  "phases": [
+    {
+      "phase": 1,
+      "title": "Frontend Foundation",
+      "duration": "Days 1-20",
+      "weeks": "Weeks 1-3",
+      "description": "Master the fundamentals of web frontend development",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript ES6+",
+        "ReactJS"
+      ],
+      "days": [
+        {
+          "day": 1,
+          "title": "Web Development Introduction & HTML Basics",
+          "topics": [
+            "Web development overview",
+            "HTML structure and semantics",
+            "HTML tags and elements",
+            "Forms and validation",
+            "Accessibility basics"
+          ],
+          "project": "Personal profile webpage",
+          "technologies": [
+            "HTML5"
+          ],
+          "practice": "Build 3 different webpage layouts",
+          "resources": [
+            "MDN HTML Guide",
+            "W3Schools HTML Tutorial"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Advanced HTML & Document Structure",
+          "topics": [
+            "Semantic HTML",
+            "HTML5 new elements",
+            "Meta tags",
+            "SEO basics",
+            "HTML best practices"
+          ],
+          "project": "Multi-page website structure",
+          "technologies": [
+            "HTML5",
+            "SEO"
+          ],
+          "practice": "Create a blog template with proper semantic structure",
+          "resources": [
+            "HTML5 Specification",
+            "SEO HTML Guide"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "CSS Fundamentals & Styling",
+          "topics": [
+            "CSS syntax",
+            "Selectors",
+            "Box model",
+            "Colors and typography",
+            "CSS units"
+          ],
+          "project": "Style the profile page",
+          "technologies": [
+            "CSS3"
+          ],
+          "practice": "Style 5 different UI components",
+          "resources": [
+            "CSS-Tricks",
+            "MDN CSS Guide"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "CSS Layout Basics",
+          "topics": [
+            "Display property",
+            "Position",
+            "Float and clear",
+            "Basic layouts",
+            "CSS reset"
+          ],
+          "project": "Multi-column layout design",
+          "technologies": [
+            "CSS3"
+          ],
+          "practice": "Build 3 different layout types",
+          "resources": [
+            "CSS Layout Guide"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Flexbox Mastery",
+          "topics": [
+            "Flexbox container properties",
+            "Flex items",
+            "Alignment and justification",
+            "Flex wrap",
+            "Practical layouts"
+          ],
+          "project": "Responsive navigation bar",
+          "technologies": [
+            "CSS Flexbox"
+          ],
+          "practice": "Create 10 flexbox examples",
+          "resources": [
+            "Flexbox Froggy Game",
+            "CSS Flexbox Guide"
+          ]
+        },
+        {
+          "day": 6,
+          "title": "CSS Grid Layout",
+          "topics": [
+            "Grid container",
+            "Grid items",
+            "Grid template",
+            "Grid areas",
+            "Responsive grids"
+          ],
+          "project": "Complex dashboard layout",
+          "technologies": [
+            "CSS Grid"
+          ],
+          "practice": "Build grid-based layouts",
+          "resources": [
+            "Grid Garden Game",
+            "CSS Grid Guide"
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Responsive Design & Media Queries",
+          "topics": [
+            "Mobile-first design",
+            "Breakpoints",
+            "Responsive images",
+            "Viewport meta tag",
+            "Touch interfaces"
+          ],
+          "project": "Fully responsive website",
+          "technologies": [
+            "Responsive CSS"
+          ],
+          "practice": "Convert 3 designs to responsive",
+          "resources": [
+            "Responsive Design Fundamentals"
+          ]
+        },
+        {
+          "day": 8,
+          "title": "CSS Animations & Transitions",
+          "topics": [
+            "CSS transitions",
+            "Keyframe animations",
+            "Transform property",
+            "Animation properties",
+            "Performance considerations"
+          ],
+          "project": "Animated portfolio site",
+          "technologies": [
+            "CSS Animations"
+          ],
+          "practice": "Create 15 different animations",
+          "resources": [
+            "CSS Animation Guide"
+          ]
+        },
+        {
+          "day": 9,
+          "title": "SASS/SCSS Preprocessor",
+          "topics": [
+            "SASS syntax",
+            "Variables",
+            "Nesting",
+            "Mixins",
+            "Functions"
+          ],
+          "project": "SASS-based design system",
+          "technologies": [
+            "SASS",
+            "CSS Preprocessors"
+          ],
+          "practice": "Convert CSS to SASS",
+          "resources": [
+            "SASS Documentation"
+          ]
+        },
+        {
+          "day": 10,
+          "title": "JavaScript Fundamentals",
+          "topics": [
+            "Variables and data types",
+            "Operators",
+            "Conditional statements",
+            "Loops",
+            "Functions"
+          ],
+          "project": "Interactive calculator",
+          "technologies": [
+            "JavaScript ES6+"
+          ],
+          "practice": "Solve 20 basic JS problems",
+          "resources": [
+            "JavaScript.info",
+            "MDN JavaScript"
+          ]
+        },
+        {
+          "day": 11,
+          "title": "JavaScript Objects & Arrays",
+          "topics": [
+            "Objects and properties",
+            "Arrays and methods",
+            "Object methods",
+            "Destructuring",
+            "Spread operator"
+          ],
+          "project": "Todo list application",
+          "technologies": [
+            "JavaScript ES6+"
+          ],
+          "practice": "Work with complex data structures",
+          "resources": [
+            "JavaScript Objects Guide"
+          ]
+        },
+        {
+          "day": 12,
+          "title": "DOM Manipulation",
+          "topics": [
+            "DOM selection",
+            "Element manipulation",
+            "Event handling",
+            "Event delegation",
+            "DOM traversal"
+          ],
+          "project": "Interactive quiz app",
+          "technologies": [
+            "JavaScript",
+            "DOM API"
+          ],
+          "practice": "Build 5 interactive components",
+          "resources": [
+            "DOM Manipulation Guide"
+          ]
+        },
+        {
+          "day": 13,
+          "title": "JavaScript ES6+ Features",
+          "topics": [
+            "Arrow functions",
+            "Template literals",
+            "Classes",
+            "Modules",
+            "Symbols"
+          ],
+          "project": "Modern JavaScript application",
+          "technologies": [
+            "ES6+"
+          ],
+          "practice": "Refactor old code to ES6+",
+          "resources": [
+            "ES6 Features Guide"
+          ]
+        },
+        {
+          "day": 14,
+          "title": "Asynchronous JavaScript",
+          "topics": [
+            "Callbacks",
+            "Promises",
+            "Async/await",
+            "Error handling",
+            "Event loop"
+          ],
+          "project": "Weather app with API",
+          "technologies": [
+            "JavaScript",
+            "Fetch API"
+          ],
+          "practice": "Work with multiple APIs",
+          "resources": [
+            "Async JavaScript Guide"
+          ]
+        },
+        {
+          "day": 15,
+          "title": "React.js Introduction",
+          "topics": [
+            "React basics",
+            "Components",
+            "JSX syntax",
+            "Props",
+            "Virtual DOM"
+          ],
+          "project": "React counter app",
+          "technologies": [
+            "React",
+            "JSX"
+          ],
+          "practice": "Build 10 simple components",
+          "resources": [
+            "React Documentation"
+          ]
+        },
+        {
+          "day": 16,
+          "title": "React State & Lifecycle",
+          "topics": [
+            "useState hook",
+            "useEffect hook",
+            "Component lifecycle",
+            "State management",
+            "Side effects"
+          ],
+          "project": "React todo application",
+          "technologies": [
+            "React Hooks"
+          ],
+          "practice": "State management exercises",
+          "resources": [
+            "React Hooks Guide"
+          ]
+        },
+        {
+          "day": 17,
+          "title": "React Event Handling & Forms",
+          "topics": [
+            "Event handlers",
+            "Form handling",
+            "Controlled components",
+            "Form validation",
+            "User input"
+          ],
+          "project": "Registration form app",
+          "technologies": [
+            "React Forms"
+          ],
+          "practice": "Build various form types",
+          "resources": [
+            "React Forms Guide"
+          ]
+        },
+        {
+          "day": 18,
+          "title": "React Router & Navigation",
+          "topics": [
+            "React Router setup",
+            "Route configuration",
+            "Navigation",
+            "URL parameters",
+            "Nested routes"
+          ],
+          "project": "Multi-page React app",
+          "technologies": [
+            "React Router"
+          ],
+          "practice": "Build SPA with routing",
+          "resources": [
+            "React Router Documentation"
+          ]
+        },
+        {
+          "day": 19,
+          "title": "Advanced React Hooks",
+          "topics": [
+            "useContext",
+            "useReducer",
+            "useRef",
+            "useMemo",
+            "useCallback",
+            "Custom hooks"
+          ],
+          "project": "Advanced React application",
+          "technologies": [
+            "Advanced React Hooks"
+          ],
+          "practice": "Create custom hooks",
+          "resources": [
+            "Advanced React Patterns"
+          ]
+        },
+        {
+          "day": 20,
+          "title": "React Performance & Best Practices",
+          "topics": [
+            "React.memo",
+            "Performance optimization",
+            "Code splitting",
+            "Lazy loading",
+            "Best practices"
+          ],
+          "project": "Optimized React portfolio",
+          "technologies": [
+            "React Performance"
+          ],
+          "practice": "Optimize React applications",
+          "resources": [
+            "React Performance Guide"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "title": "Backend Development",
+      "duration": "Days 21-40",
+      "weeks": "Weeks 4-6",
+      "description": "Master backend technologies and server-side development",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "SQL",
+        "DBMS"
+      ],
+      "days": [
+        {
+          "day": 21,
+          "title": "Node.js Fundamentals",
+          "topics": [
+            "Node.js runtime",
+            "NPM package manager",
+            "Modules and require",
+            "File system operations",
+            "Process and environment"
+          ],
+          "project": "Basic Node.js server",
+          "technologies": [
+            "Node.js",
+            "NPM"
+          ],
+          "practice": "Build CLI applications",
+          "resources": [
+            "Node.js Documentation"
+          ]
+        },
+        {
+          "day": 22,
+          "title": "Express.js Framework",
+          "topics": [
+            "Express setup",
+            "Routing",
+            "Middleware",
+            "Request/Response",
+            "Error handling"
+          ],
+          "project": "REST API with Express",
+          "technologies": [
+            "Express.js"
+          ],
+          "practice": "Build API endpoints",
+          "resources": [
+            "Express.js Guide"
+          ]
+        },
+        {
+          "day": 23,
+          "title": "Database Fundamentals & DBMS",
+          "topics": [
+            "Database concepts",
+            "RDBMS vs NoSQL",
+            "Database design",
+            "Normalization",
+            "ACID properties"
+          ],
+          "project": "Database schema design",
+          "technologies": [
+            "DBMS",
+            "Database Design"
+          ],
+          "practice": "Design 3 database schemas",
+          "resources": [
+            "Database Design Fundamentals"
+          ]
+        },
+        {
+          "day": 24,
+          "title": "SQL Basics",
+          "topics": [
+            "SQL syntax",
+            "Data types",
+            "Creating tables",
+            "INSERT, SELECT, UPDATE, DELETE",
+            "Basic queries"
+          ],
+          "project": "SQL database operations",
+          "technologies": [
+            "SQL",
+            "MySQL/PostgreSQL"
+          ],
+          "practice": "100 SQL queries",
+          "resources": [
+            "SQL Tutorial",
+            "W3Schools SQL"
+          ]
+        },
+        {
+          "day": 25,
+          "title": "Advanced SQL",
+          "topics": [
+            "JOINs",
+            "Subqueries",
+            "Aggregate functions",
+            "GROUP BY, HAVING",
+            "Window functions"
+          ],
+          "project": "Complex database queries",
+          "technologies": [
+            "Advanced SQL"
+          ],
+          "practice": "Complex query challenges",
+          "resources": [
+            "Advanced SQL Guide"
+          ]
+        },
+        {
+          "day": 26,
+          "title": "Database Relationships & Constraints",
+          "topics": [
+            "Primary keys",
+            "Foreign keys",
+            "One-to-many",
+            "Many-to-many",
+            "Constraints"
+          ],
+          "project": "E-commerce database",
+          "technologies": [
+            "Relational Databases"
+          ],
+          "practice": "Design relational schemas",
+          "resources": [
+            "Database Relationships Guide"
+          ]
+        },
+        {
+          "day": 27,
+          "title": "Database Optimization & Indexing",
+          "topics": [
+            "Query optimization",
+            "Indexing strategies",
+            "Performance tuning",
+            "Execution plans",
+            "Database monitoring"
+          ],
+          "project": "Optimized database application",
+          "technologies": [
+            "Database Optimization"
+          ],
+          "practice": "Optimize slow queries",
+          "resources": [
+            "Database Performance Guide"
+          ]
+        },
+        {
+          "day": 28,
+          "title": "Node.js with Databases",
+          "topics": [
+            "Database drivers",
+            "Connection pooling",
+            "Query builders",
+            "ORM introduction",
+            "Migrations"
+          ],
+          "project": "Node.js database integration",
+          "technologies": [
+            "Node.js",
+            "Database Drivers"
+          ],
+          "practice": "Connect multiple databases",
+          "resources": [
+            "Node.js Database Guide"
+          ]
+        },
+        {
+          "day": 29,
+          "title": "Authentication & Authorization",
+          "topics": [
+            "JWT tokens",
+            "Session management",
+            "Password hashing",
+            "OAuth",
+            "Security best practices"
+          ],
+          "project": "User authentication system",
+          "technologies": [
+            "JWT",
+            "bcrypt",
+            "Passport.js"
+          ],
+          "practice": "Implement auth systems",
+          "resources": [
+            "Authentication Guide"
+          ]
+        },
+        {
+          "day": 30,
+          "title": "API Design & REST Principles",
+          "topics": [
+            "REST architecture",
+            "HTTP methods",
+            "Status codes",
+            "API versioning",
+            "Documentation"
+          ],
+          "project": "RESTful API design",
+          "technologies": [
+            "REST API",
+            "Swagger"
+          ],
+          "practice": "Design API specifications",
+          "resources": [
+            "REST API Design Guide"
+          ]
+        },
+        {
+          "day": 31,
+          "title": "Testing Backend Applications",
+          "topics": [
+            "Unit testing",
+            "Integration testing",
+            "Test-driven development",
+            "Mocking",
+            "Test frameworks"
+          ],
+          "project": "Tested API application",
+          "technologies": [
+            "Jest",
+            "Supertest",
+            "Mocha"
+          ],
+          "practice": "Write comprehensive tests",
+          "resources": [
+            "Node.js Testing Guide"
+          ]
+        },
+        {
+          "day": 32,
+          "title": "Error Handling & Logging",
+          "topics": [
+            "Error handling patterns",
+            "Custom error classes",
+            "Logging strategies",
+            "Monitoring",
+            "Debugging"
+          ],
+          "project": "Robust error handling system",
+          "technologies": [
+            "Winston",
+            "Error Handling"
+          ],
+          "practice": "Implement logging systems",
+          "resources": [
+            "Error Handling Best Practices"
+          ]
+        },
+        {
+          "day": 33,
+          "title": "File Upload & Storage",
+          "topics": [
+            "File upload handling",
+            "Storage solutions",
+            "Image processing",
+            "Cloud storage",
+            "CDN integration"
+          ],
+          "project": "File upload service",
+          "technologies": [
+            "Multer",
+            "AWS S3",
+            "Cloudinary"
+          ],
+          "practice": "Build file management systems",
+          "resources": [
+            "File Upload Guide"
+          ]
+        },
+        {
+          "day": 34,
+          "title": "Email & Communication Services",
+          "topics": [
+            "Email services",
+            "Template engines",
+            "Notifications",
+            "Real-time communication",
+            "WebSockets"
+          ],
+          "project": "Communication system",
+          "technologies": [
+            "Nodemailer",
+            "Socket.io"
+          ],
+          "practice": "Build notification systems",
+          "resources": [
+            "Node.js Communication Guide"
+          ]
+        },
+        {
+          "day": 35,
+          "title": "Caching & Performance",
+          "topics": [
+            "Caching strategies",
+            "Redis",
+            "Memory caching",
+            "CDN",
+            "Performance optimization"
+          ],
+          "project": "High-performance API",
+          "technologies": [
+            "Redis",
+            "Caching"
+          ],
+          "practice": "Implement caching solutions",
+          "resources": [
+            "Caching Strategies Guide"
+          ]
+        },
+        {
+          "day": 36,
+          "title": "API Security",
+          "topics": [
+            "Input validation",
+            "SQL injection prevention",
+            "XSS protection",
+            "CSRF protection",
+            "Rate limiting"
+          ],
+          "project": "Security-hardened API",
+          "technologies": [
+            "Helmet.js",
+            "Joi",
+            "Rate Limiting"
+          ],
+          "practice": "Implement security measures",
+          "resources": [
+            "API Security Guide"
+          ]
+        },
+        {
+          "day": 37,
+          "title": "Microservices Architecture",
+          "topics": [
+            "Microservices principles",
+            "Service communication",
+            "API Gateway",
+            "Service discovery",
+            "Load balancing"
+          ],
+          "project": "Simple microservices setup",
+          "technologies": [
+            "Microservices",
+            "Docker"
+          ],
+          "practice": "Design service architecture",
+          "resources": [
+            "Microservices Guide"
+          ]
+        },
+        {
+          "day": 38,
+          "title": "GraphQL Introduction",
+          "topics": [
+            "GraphQL concepts",
+            "Queries and mutations",
+            "Schema design",
+            "Resolvers",
+            "GraphQL vs REST"
+          ],
+          "project": "GraphQL API",
+          "technologies": [
+            "GraphQL",
+            "Apollo Server"
+          ],
+          "practice": "Build GraphQL services",
+          "resources": [
+            "GraphQL Documentation"
+          ]
+        },
+        {
+          "day": 39,
+          "title": "Real-time Applications",
+          "topics": [
+            "WebSocket implementation",
+            "Real-time data",
+            "Chat applications",
+            "Live updates",
+            "Socket.io"
+          ],
+          "project": "Real-time chat application",
+          "technologies": [
+            "Socket.io",
+            "WebSockets"
+          ],
+          "practice": "Build real-time features",
+          "resources": [
+            "Real-time Apps Guide"
+          ]
+        },
+        {
+          "day": 40,
+          "title": "Backend Project Integration",
+          "topics": [
+            "Full backend integration",
+            "API documentation",
+            "Testing strategies",
+            "Deployment preparation",
+            "Code review"
+          ],
+          "project": "Complete backend application",
+          "technologies": [
+            "Full Backend Stack"
+          ],
+          "practice": "Build complete backend",
+          "resources": [
+            "Backend Best Practices"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "title": "Enterprise Technologies",
+      "duration": "Days 41-55",
+      "weeks": "Weeks 7-8",
+      "description": "Learn enterprise-level technologies: C# and Spring Boot",
+      "technologies": [
+        "C#",
+        "ASP.NET Core",
+        "Spring Boot",
+        "Java"
+      ],
+      "days": [
+        {
+          "day": 41,
+          "title": "C# Language Fundamentals",
+          "topics": [
+            "C# syntax",
+            "Data types",
+            "Variables",
+            "Operators",
+            "Control structures"
+          ],
+          "project": "Console calculator",
+          "technologies": [
+            "C#",
+            ".NET"
+          ],
+          "practice": "Solve basic C# problems",
+          "resources": [
+            "Microsoft C# Guide",
+            "W3Schools C#"
+          ]
+        },
+        {
+          "day": 42,
+          "title": "C# Object-Oriented Programming",
+          "topics": [
+            "Classes and objects",
+            "Inheritance",
+            "Polymorphism",
+            "Encapsulation",
+            "Abstraction"
+          ],
+          "project": "Object-oriented application",
+          "technologies": [
+            "C# OOP"
+          ],
+          "practice": "Build OOP examples",
+          "resources": [
+            "C# OOP Guide"
+          ]
+        },
+        {
+          "day": 43,
+          "title": "C# Advanced Concepts",
+          "topics": [
+            "Generics",
+            "Collections",
+            "LINQ",
+            "Delegates",
+            "Events"
+          ],
+          "project": "Advanced C# application",
+          "technologies": [
+            "Advanced C#"
+          ],
+          "practice": "Advanced C# exercises",
+          "resources": [
+            "Advanced C# Guide"
+          ]
+        },
+        {
+          "day": 44,
+          "title": "C# Exception Handling & File I/O",
+          "topics": [
+            "Exception handling",
+            "Try-catch blocks",
+            "File operations",
+            "Streams",
+            "Serialization"
+          ],
+          "project": "File management system",
+          "technologies": [
+            "C# I/O"
+          ],
+          "practice": "File processing applications",
+          "resources": [
+            "C# File I/O Guide"
+          ]
+        },
+        {
+          "day": 45,
+          "title": "ASP.NET Core Introduction",
+          "topics": [
+            "ASP.NET Core basics",
+            "MVC pattern",
+            "Controllers",
+            "Views",
+            "Models"
+          ],
+          "project": "Basic web application",
+          "technologies": [
+            "ASP.NET Core",
+            "MVC"
+          ],
+          "practice": "Build MVC applications",
+          "resources": [
+            "ASP.NET Core Documentation"
+          ]
+        },
+        {
+          "day": 46,
+          "title": "ASP.NET Core Web API",
+          "topics": [
+            "Web API controllers",
+            "HTTP methods",
+            "Model binding",
+            "Action results",
+            "Routing"
+          ],
+          "project": "RESTful Web API",
+          "technologies": [
+            "ASP.NET Web API"
+          ],
+          "practice": "Build API endpoints",
+          "resources": [
+            "Web API Guide"
+          ]
+        },
+        {
+          "day": 47,
+          "title": "Entity Framework Core",
+          "topics": [
+            "ORM concepts",
+            "DbContext",
+            "Models",
+            "Migrations",
+            "Database operations"
+          ],
+          "project": "Data-driven application",
+          "technologies": [
+            "Entity Framework Core"
+          ],
+          "practice": "Database applications",
+          "resources": [
+            "EF Core Documentation"
+          ]
+        },
+        {
+          "day": 48,
+          "title": "Java Fundamentals for Spring",
+          "topics": [
+            "Java syntax review",
+            "OOP in Java",
+            "Collections",
+            "Annotations",
+            "Maven basics"
+          ],
+          "project": "Java backend application",
+          "technologies": [
+            "Java",
+            "Maven"
+          ],
+          "practice": "Java programming exercises",
+          "resources": [
+            "Java Documentation"
+          ]
+        },
+        {
+          "day": 49,
+          "title": "Spring Framework Basics",
+          "topics": [
+            "Spring IoC",
+            "Dependency injection",
+            "Spring beans",
+            "Application context",
+            "Configuration"
+          ],
+          "project": "Spring application",
+          "technologies": [
+            "Spring Framework"
+          ],
+          "practice": "Spring configuration examples",
+          "resources": [
+            "Spring Documentation"
+          ]
+        },
+        {
+          "day": 50,
+          "title": "Spring Boot Introduction",
+          "topics": [
+            "Spring Boot basics",
+            "Auto-configuration",
+            "Starter dependencies",
+            "Application properties",
+            "Embedded servers"
+          ],
+          "project": "Spring Boot web service",
+          "technologies": [
+            "Spring Boot"
+          ],
+          "practice": "Build Spring Boot apps",
+          "resources": [
+            "Spring Boot Guide"
+          ]
+        },
+        {
+          "day": 51,
+          "title": "Spring Boot Web Development",
+          "topics": [
+            "Spring MVC",
+            "REST controllers",
+            "Request mapping",
+            "Path variables",
+            "Request bodies"
+          ],
+          "project": "Spring Boot REST API",
+          "technologies": [
+            "Spring Boot Web"
+          ],
+          "practice": "Build REST services",
+          "resources": [
+            "Spring Web Guide"
+          ]
+        },
+        {
+          "day": 52,
+          "title": "Spring Data JPA",
+          "topics": [
+            "JPA repositories",
+            "Custom queries",
+            "Relationships",
+            "Pagination",
+            "Database integration"
+          ],
+          "project": "Data persistence layer",
+          "technologies": [
+            "Spring Data JPA"
+          ],
+          "practice": "Database operations",
+          "resources": [
+            "Spring Data Guide"
+          ]
+        },
+        {
+          "day": 53,
+          "title": "Spring Security",
+          "topics": [
+            "Authentication",
+            "Authorization",
+            "Security configuration",
+            "JWT integration",
+            "Role-based access"
+          ],
+          "project": "Secure Spring Boot API",
+          "technologies": [
+            "Spring Security"
+          ],
+          "practice": "Implement security features",
+          "resources": [
+            "Spring Security Guide"
+          ]
+        },
+        {
+          "day": 54,
+          "title": "Spring Boot Testing",
+          "topics": [
+            "Unit testing",
+            "Integration testing",
+            "@SpringBootTest",
+            "Test slices",
+            "MockMvc"
+          ],
+          "project": "Tested Spring Boot application",
+          "technologies": [
+            "Spring Boot Testing"
+          ],
+          "practice": "Write comprehensive tests",
+          "resources": [
+            "Spring Testing Guide"
+          ]
+        },
+        {
+          "day": 55,
+          "title": "Enterprise Integration",
+          "topics": [
+            "Microservices with Spring",
+            "Configuration management",
+            "Monitoring",
+            "Health checks",
+            "Production deployment"
+          ],
+          "project": "Production-ready service",
+          "technologies": [
+            "Spring Boot Production"
+          ],
+          "practice": "Production deployment",
+          "resources": [
+            "Spring Production Guide"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "title": "Data Structures & Algorithms",
+      "duration": "Days 56-70",
+      "weeks": "Weeks 9-10",
+      "description": "Master DSA for technical interviews and optimization",
+      "technologies": [
+        "DSA",
+        "Algorithm Design",
+        "Problem Solving"
+      ],
+      "days": [
+        {
+          "day": 56,
+          "title": "DSA Introduction & Complexity Analysis",
+          "topics": [
+            "Time complexity",
+            "Space complexity",
+            "Big O notation",
+            "Algorithm analysis",
+            "Performance metrics"
+          ],
+          "project": "Algorithm complexity calculator",
+          "technologies": [
+            "DSA Fundamentals"
+          ],
+          "practice": "Analyze algorithm complexities",
+          "resources": [
+            "DSA Introduction Guide"
+          ]
+        },
+        {
+          "day": 57,
+          "title": "Arrays & Strings",
+          "topics": [
+            "Array operations",
+            "String manipulation",
+            "Two pointers",
+            "Sliding window",
+            "Array problems"
+          ],
+          "project": "Array and string utilities",
+          "technologies": [
+            "Arrays",
+            "Strings"
+          ],
+          "practice": "50 array/string problems",
+          "resources": [
+            "Array Problems",
+            "LeetCode Arrays"
+          ]
+        },
+        {
+          "day": 58,
+          "title": "Linked Lists",
+          "topics": [
+            "Singly linked lists",
+            "Doubly linked lists",
+            "Circular lists",
+            "List operations",
+            "List problems"
+          ],
+          "project": "Custom linked list implementation",
+          "technologies": [
+            "Linked Lists"
+          ],
+          "practice": "30 linked list problems",
+          "resources": [
+            "Linked List Guide"
+          ]
+        },
+        {
+          "day": 59,
+          "title": "Stacks & Queues",
+          "topics": [
+            "Stack operations",
+            "Queue operations",
+            "Applications",
+            "Priority queues",
+            "Deque"
+          ],
+          "project": "Expression evaluator",
+          "technologies": [
+            "Stacks",
+            "Queues"
+          ],
+          "practice": "25 stack/queue problems",
+          "resources": [
+            "Stack Queue Guide"
+          ]
+        },
+        {
+          "day": 60,
+          "title": "Recursion & Backtracking",
+          "topics": [
+            "Recursive thinking",
+            "Base cases",
+            "Backtracking patterns",
+            "Optimization",
+            "Recursive problems"
+          ],
+          "project": "Sudoku solver",
+          "technologies": [
+            "Recursion",
+            "Backtracking"
+          ],
+          "practice": "30 recursion problems",
+          "resources": [
+            "Recursion Guide"
+          ]
+        },
+        {
+          "day": 61,
+          "title": "Binary Trees",
+          "topics": [
+            "Tree structure",
+            "Tree traversals",
+            "Binary search trees",
+            "Tree problems",
+            "Tree algorithms"
+          ],
+          "project": "Binary tree visualizer",
+          "technologies": [
+            "Binary Trees"
+          ],
+          "practice": "35 tree problems",
+          "resources": [
+            "Binary Tree Guide"
+          ]
+        },
+        {
+          "day": 62,
+          "title": "Heaps & Priority Queues",
+          "topics": [
+            "Heap properties",
+            "Heap operations",
+            "Heap sort",
+            "Priority queue",
+            "Heap applications"
+          ],
+          "project": "Task scheduler system",
+          "technologies": [
+            "Heaps"
+          ],
+          "practice": "20 heap problems",
+          "resources": [
+            "Heap Guide"
+          ]
+        },
+        {
+          "day": 63,
+          "title": "Hash Tables & Hashing",
+          "topics": [
+            "Hash functions",
+            "Collision handling",
+            "Hash table operations",
+            "Applications",
+            "Hash problems"
+          ],
+          "project": "Custom hash table",
+          "technologies": [
+            "Hash Tables"
+          ],
+          "practice": "25 hashing problems",
+          "resources": [
+            "Hashing Guide"
+          ]
+        },
+        {
+          "day": 64,
+          "title": "Graphs - Fundamentals",
+          "topics": [
+            "Graph representation",
+            "Graph traversal",
+            "BFS",
+            "DFS",
+            "Connected components"
+          ],
+          "project": "Social network analyzer",
+          "technologies": [
+            "Graphs"
+          ],
+          "practice": "20 graph traversal problems",
+          "resources": [
+            "Graph Fundamentals"
+          ]
+        },
+        {
+          "day": 65,
+          "title": "Advanced Graph Algorithms",
+          "topics": [
+            "Shortest path",
+            "Dijkstra's algorithm",
+            "Bellman-Ford",
+            "Floyd-Warshall",
+            "MST algorithms"
+          ],
+          "project": "Route finder application",
+          "technologies": [
+            "Advanced Graphs"
+          ],
+          "practice": "15 advanced graph problems",
+          "resources": [
+            "Advanced Graph Algorithms"
+          ]
+        },
+        {
+          "day": 66,
+          "title": "Dynamic Programming - Basics",
+          "topics": [
+            "DP concepts",
+            "Memoization",
+            "Tabulation",
+            "Optimal substructure",
+            "Basic DP problems"
+          ],
+          "project": "Fibonacci variations",
+          "technologies": [
+            "Dynamic Programming"
+          ],
+          "practice": "25 basic DP problems",
+          "resources": [
+            "DP Basics Guide"
+          ]
+        },
+        {
+          "day": 67,
+          "title": "Advanced Dynamic Programming",
+          "topics": [
+            "Advanced DP patterns",
+            "2D DP",
+            "State optimization",
+            "Complex DP problems",
+            "DP on trees"
+          ],
+          "project": "Advanced DP solutions",
+          "technologies": [
+            "Advanced DP"
+          ],
+          "practice": "20 advanced DP problems",
+          "resources": [
+            "Advanced DP Guide"
+          ]
+        },
+        {
+          "day": 68,
+          "title": "Greedy Algorithms",
+          "topics": [
+            "Greedy strategy",
+            "Activity selection",
+            "Huffman coding",
+            "Greedy vs DP",
+            "Greedy problems"
+          ],
+          "project": "Scheduling optimizer",
+          "technologies": [
+            "Greedy Algorithms"
+          ],
+          "practice": "20 greedy problems",
+          "resources": [
+            "Greedy Algorithms Guide"
+          ]
+        },
+        {
+          "day": 69,
+          "title": "Advanced Topics & Problem Solving",
+          "topics": [
+            "Bit manipulation",
+            "Math algorithms",
+            "String algorithms",
+            "Advanced techniques",
+            "Competitive programming"
+          ],
+          "project": "Algorithm visualization tool",
+          "technologies": [
+            "Advanced Algorithms"
+          ],
+          "practice": "Mixed advanced problems",
+          "resources": [
+            "Advanced Techniques"
+          ]
+        },
+        {
+          "day": 70,
+          "title": "Final Project & Portfolio",
+          "topics": [
+            "Capstone project",
+            "Code optimization",
+            "Documentation",
+            "Portfolio preparation",
+            "Interview preparation"
+          ],
+          "project": "Complete full-stack application",
+          "technologies": [
+            "Full Stack Integration"
+          ],
+          "practice": "Mock interviews",
+          "resources": [
+            "Interview Preparation"
+          ]
+        }
+      ]
+    }
+  ],
+  "skills_summary": {
+    "frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript ES6+",
+      "React.js",
+      "Responsive Design",
+      "UI/UX"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "Authentication",
+      "Database Integration"
+    ],
+    "databases": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Database Design",
+      "Query Optimization"
+    ],
+    "enterprise": [
+      "C#",
+      "ASP.NET Core",
+      "Spring Boot",
+      "Java",
+      "Enterprise Patterns"
+    ],
+    "dsa": [
+      "Data Structures",
+      "Algorithms",
+      "Problem Solving",
+      "Optimization",
+      "Technical Interviews"
+    ],
+    "tools": [
+      "Git",
+      "npm",
+      "Maven",
+      "Visual Studio",
+      "IntelliJ IDEA",
+      "Database Tools"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Code Review",
+      "Documentation",
+      "Testing",
+      "Debugging"
+    ]
+  },
+  "career_outcomes": [
+    "Full-Stack Web Developer",
+    "Frontend Developer",
+    "Backend Developer",
+    "Software Engineer",
+    ".NET Developer",
+    "Java Developer",
+    "Database Developer"
+  ],
+  "projects_built": [
+    "Personal Portfolio Website",
+    "React Todo Application",
+    "RESTful API Server",
+    "Authentication System",
+    "E-commerce Database",
+    "Spring Boot Microservice",
+    "Algorithm Visualizer",
+    "Complete Full-Stack Application"
+  ]
+}
